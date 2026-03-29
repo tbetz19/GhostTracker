@@ -1,0 +1,4 @@
+repository "GhostTracker2D/GhostTracker2D@1375641998123@cloud"
+  path "/"
+    br "/main"
+    co "/main"
